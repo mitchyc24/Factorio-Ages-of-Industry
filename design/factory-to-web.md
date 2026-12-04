@@ -1,6 +1,6 @@
 # Factory to Web (working title)
 
-**Stage:** Ideation (brainstorming, no implementation yet).
+**Stage:** Ideation, parked. Neo wants to refine the idea further before going deeper, so it starts on a solid foundation.
 
 ## Pitch
 
@@ -133,6 +133,7 @@ A single-player prototype that:
 ## Decisions log
 
 - 2026-12: Brainstorming only; no code until the questions above settle.
+- 2026-12: Parked while Neo thinks it through; it felt complex out of the gate.
 
 ## Parked ideas
 

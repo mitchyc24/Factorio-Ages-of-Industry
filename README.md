@@ -11,7 +11,7 @@ mods/                     one folder per playable mod (what Factorio loads)
   ages-of-industry/       Age-of-Empires-style progression overhaul (prototype)
 design/                   design docs: ideas, open questions, decisions
   ages-of-industry.md
-  tower-defense-survival.md
+  streaming-defense.md
   factory-to-web.md
 reference/factorio-api/   Factorio API dumps and notes used while modding
 ```
@@ -21,7 +21,7 @@ reference/factorio-api/   Factorio API dumps and notes used while modding
 | Mod | Stage | Design doc |
 | --- | --- | --- |
 | Ages of Industry | Design + early prototype | [design/ages-of-industry.md](design/ages-of-industry.md) |
-| Tower defense survival (working title) | Ideation | [design/tower-defense-survival.md](design/tower-defense-survival.md) |
+| Streaming Defense (working title) | Ideation | [design/streaming-defense.md](design/streaming-defense.md) |
 | Factory to Web (working title) | Ideation | [design/factory-to-web.md](design/factory-to-web.md) |
 
 ## Running a mod locally
