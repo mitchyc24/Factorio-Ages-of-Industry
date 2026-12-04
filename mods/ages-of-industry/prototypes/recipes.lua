@@ -37,7 +37,7 @@ data:extend({
 		energy_required = 3,
 		ingredients = { item("wood", 2) },
 		results = { item("aoi-writings", 1) },
-		-- TODO(deepen): replace with the readme's full chain --
+		-- TODO(deepen): replace with the design doc's full chain --
 		-- Wood -> Planks + Sawdust -> Pulp -> Paper -> Books -- once
 		-- Forestry/Paper is built out. This stub keeps early research
 		-- reachable without that dependency chain existing yet.

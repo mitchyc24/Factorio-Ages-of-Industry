@@ -1,5 +1,5 @@
 -- file: prototypes/fluids.lua
--- Fresh Water: the sole representative of the readme's water-mechanics
+-- Fresh Water: the sole representative of the design doc's water-mechanics
 -- system this pass (Salt Water / Waste Water are deferred to a later pass).
 local util = require("util")
 
